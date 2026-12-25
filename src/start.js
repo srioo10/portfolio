@@ -71,8 +71,9 @@ const pupils = $$('.pupils'); addEventListener('pointermove', e => { if (!here) 
 // No 3D here, or far too slow: the same film as a video, behind the same controls. It waits at the same places, and if it can't play, a push goes on to the next screen.
 function video() {
   if (root.classList.contains('flat')) return
-  let i = window.heist?.at || 0, awake = here === 0, refused = false; root.classList.add('flat'); $('#film').insertAdjacentHTML('beforebegin', $('#asvideo').textContent + '<button type="button" id="play" aria-label="Play the film" hidden></button>')
+  let i = window.heist?.at || 0, awake = here === 0, refused = false; root.classList.add('flat'); const tall = innerWidth / innerHeight < .62; root.classList.toggle('tall', tall); $('#film').insertAdjacentHTML('beforebegin', $('#asvideo').textContent + '<button type="button" id="play" aria-label="Play the film" hidden></button>')
   const v = $('.film'), play = $('#play'), words = $$('#film section'), AT = v.dataset.stops.split(' ').map(Number), there = () => v.currentTime >= AT[i] - .05, lost = () => refused || v.error || v.readyState < (calm ? 1 : 3)
+  if (tall) { v.src = './heist-tall.mp4'; v.poster = './heist-tall.jpg' }   // a phone gets its own film, and the words go on top as real text
   v.controls = false; v.muted = true; v.preload = 'auto'
   const tell = () => { play.hidden = !refused; words.forEach(e => e.classList.toggle('now', +e.dataset.stop === i && there())) }
   const roll = () => { if (awake && !calm && !there()) v.play().then(() => { refused = false; tell() }, e => { refused = e.name === 'NotAllowedError'; tell() }) }
