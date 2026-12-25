@@ -2,7 +2,7 @@
 
 My site: https://srioo10.github.io/portfolio/
 
-Four thieves try to rob a computer, and each one gets caught by something I made. After that come my projects, how I work, my skills and how to reach me.
+Some big potato stuff 
 
 ![Four small cartoon thieves flying at a round computer that is the second O in SOORAJ](public/share.jpg)
 
