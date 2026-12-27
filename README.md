@@ -6,7 +6,8 @@ Some big potato stuff
 
 ![Four small cartoon thieves flying at a round computer that is the second O in SOORAJ](public/share.jpg)
 
-It's plain HTML, CSS and JavaScript with [three.js](https://threejs.org). The film is drawn live by your graphics card. If a computer can't do that, it plays the same film as a video, with the same controls.
+It's plain HTML, CSS and JavaScript with [three.js](https://threejs.org). 
+The film is drawn live by your graphics card. If a computer can't do that, it plays the same film as a video, with the same controls.
 
 ```
 npm install
@@ -21,4 +22,4 @@ npm run dev
 | `src/world.js`, `shell.js`, `glsl.js` | the computer and the thieves |
 | `src/looks.js` | the small matte you can try under How I work |
 
-The page loads its own files and nothing else. No trackers, no cookies.
+The page loads its own files and nothing else. (Trust me bro)
